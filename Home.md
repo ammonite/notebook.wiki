@@ -6,7 +6,7 @@ English land law: [http://en.wikipedia.org/wiki/Category:Land_law](http://en.wik
 
 http://stackoverflow.com/questions/18767523/fitting-data-with-numpy
 
->>> x
+>>> x<b>
 array([ 3.08,  3.1 ,  3.12,  3.14,  3.16,  3.18,  3.2 ,  3.22,  3.24,
     3.26,  3.28,  3.3 ,  3.32,  3.34,  3.36,  3.38,  3.4 ,  3.42,
     3.44,  3.46,  3.48,  3.5 ,  3.52,  3.54,  3.56,  3.58,  3.6 ,
